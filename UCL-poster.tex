@@ -1,0 +1,109 @@
+\documentclass[
+  final,
+  hyperref={colorlinks,linkcolor=UCLLightBlue,urlcolor=UCLLightBlue}
+  ]{beamer}
+\mode<presentation> {
+  \usetheme{UCL}
+}
+\usepackage{subcaption}
+\usepackage{lipsum}
+\captionsetup{font=normalsize,labelfont={color=blue,normalsize},compatibility=false,justification=centering}
+\usepackage{type1cm}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm, amssymb, latexsym}
+\usepackage{multirow}
+\usepackage{csquotes}
+\usepackage[default,scale=0.95]{opensans}
+\boldmath{}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, arrows}
+\usepackage[natbib=false,backend=biber,sorting=nyt,style=nature]{biblatex}
+\addbibresource{masterbib.bib}
+\usepackage[orientation=portrait,size=a0,debug,scale=1.3]{beamerposter}
+\graphicspath{{./images/}}
+\renewcommand{\figurename}{}
+
+\title[CNS poster]{\Huge A really awesome title}
+\author{Author 1\textsuperscript{1}, Author 2\textsuperscript{2}, Author 3\textsuperscript{3}}
+\institute[Inst]{\textsuperscript{1}Institute 1; \textsuperscript{2}Institute 2; \textsuperscript{3}Institute 3;}
+\begin{document}
+\begin{frame}{}
+  \begin{block}{Introduction}
+    \begin{columns}
+      \begin{column}{0.72\textwidth}
+        \begin{itemize}
+          \item Item 1
+          \item Item 2
+            \begin{itemize}
+                \item Sub item 1
+                \item Sub item 2
+                \item Sub item 3
+                \item Sub item 4
+            \end{itemize}
+        \end{itemize}
+      \end{column}
+      \begin{column}{0.27\textwidth}
+        \centering
+        \begin{figure}[b]
+          \centering
+          \includegraphics[width=0.38\textwidth,keepaspectratio]{example-image-a}
+          \includegraphics[width=0.60\textwidth,keepaspectratio]{example-image-b}
+        \end{figure}
+      \end{column}
+    \end{columns}
+  \end{block}
+  \begin{block}{Another block}
+    \begin{columns}
+      \begin{column}{0.40\textwidth}
+          \textbf{\Large{Something 1}}
+        \begin{itemize}
+          \item Item 1
+          \item Item 2
+          \item Item 3
+          \item Item 4
+        \end{itemize}\vspace{1ex}
+          \textbf{\Large{Something 2}}
+        \begin{itemize}
+          \item Item 1
+          \item Item 2
+          \item Item 3
+          \item Item 4
+        \end{itemize}
+      \end{column}
+      \begin{column}{0.60\textwidth}
+        \begin{figure}[c]
+          \centering
+          \includegraphics[width=0.49\textwidth,keepaspectratio]{example-image-c}
+          \includegraphics[width=0.49\textwidth,keepaspectratio]{example-image-a}\\\vspace{1cm}
+          \includegraphics[width=0.49\textwidth,keepaspectratio]{example-image-b}
+          \includegraphics[width=0.49\textwidth,keepaspectratio]{example-image-a}
+        \end{figure}
+      \end{column}
+    \end{columns}
+  \end{block}
+  % \begin{block}{Differences in facilitation/suppression of dendritic inputs between human and rodent models}
+  %   \begin{figure}[t]
+  %     \centering
+  %         \includegraphics[width=0.2\textwidth,keepaspectratio]{example-image-a}
+  %   \end{figure}
+  % \end{block}
+  \begin{block}{Discussion and Outlook}
+    \begin{itemize}
+        \item Item 1
+            \begin{itemize}
+                \item Item 2
+                \item Item 3
+            \end{itemize}
+        \item Item 4
+            \begin{itemize}
+                \item Item 1
+                \item Item 2
+            \end{itemize}
+    \end{itemize}
+  \end{block}
+  \begin{block}{References}
+    \renewcommand*{\bibfont}{\footnotesize}
+    \printbibliography%
+  \end{block}
+\end{frame}
+\end{document}

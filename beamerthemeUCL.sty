@@ -1,0 +1,152 @@
+\ProvidesPackage{beamerthemeUCL}
+\RequirePackage{setspace}
+\RequirePackage{xcolor}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\selectcolormodel{cmyk}
+%\useinnertheme{default}
+\mode<presentation>
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% UCL colors: https://www.ucl.ac.uk/brand/brand-essentials/colour-palette#colour-pairings
+\definecolor{UCLDarkBlue}{cmyk}{1.0,0.87,0.43,0.46}
+\definecolor{UCLBlack}{cmyk}{1.0,1.0,1.0,1.0}
+\definecolor{UCLWhite}{cmyk}{0.0,0.0,0.0,0.0}
+\definecolor{UCLPink}{cmyk}{0.24,0.99,0.31,0.15}
+\definecolor{UCLYellow}{cmyk}{0.0,0.23,0.84,0.0}
+\definecolor{UCLGreen}{cmyk}{0.62,0.0,0.83,0.0}
+\definecolor{UCLPurple}{cmyk}{0.87,1.0,0.18,0.06}
+\definecolor{UCLLightBlue}{cmyk}{0.66,0.00,0.29,0.00}
+
+\definecolor{CoolGrey}{cmyk}{0.12,0.08,0.08,0.23}
+\definecolor{WarmGrey}{cmyk}{0.16,0.23,0.23,0.44}
+\definecolor{Stone}{cmyk}{0.11,0.13,0.30,0.32}
+
+\setbeamercolor{headline}{fg=white,bg=UCLBlack}
+\setbeamercolor{title in headline}{fg=white}
+\setbeamercolor{author in headline}{fg=CoolGrey}
+\setbeamercolor{institute in headline}{fg=CoolGrey}
+\setbeamercolor{separation line}{fg=CoolGrey}
+
+\setbeamercolor{footline}{fg=UCLDarkBlue, bg=white}
+\setbeamerfont{footline}{size=\LARGE}
+\setbeamercolor{lower separation line foot}{fg=CoolGrey, bg=white}
+\setbeamercolor{upper separation line foot}{fg=CoolGrey, bg=white}
+\setbeamercolor{author in head/foot}{fg=CoolGrey, bg=UCLDarkBlue}
+\setbeamercolor{title in head/foot}{fg=CoolGrey, bg=UCLDarkBlue}
+
+\setbeamercolor*{block body}{fg=black, bg=white}
+\setbeamercolor*{block title}{bg=UCLBlack, fg=white}
+\setbeamerfont{block title}{size=\LARGE}
+\setbeamerfont{block body}{size=\large}
+
+\setbeamercolor*{alerted text}{fg=UCLPink}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{itemize subitem}[triangle]
+\setbeamertemplate{itemize subsubitem}[triangle]
+%\setbeamerfont{itemize/enumerate body}{size=\large}
+%\setbeamerfont{itemize/enumerate subbody}{parent=itemize/enumerate body}
+%\setbeamerfont{itemize/enumerate subbody}{parent=itemize/enumerate body}
+\setbeamertemplate{itemize/enumerate body begin}{\large}
+\setbeamertemplate{itemize/enumerate subbody begin}{\large}
+\setbeamertemplate{itemize/enumerate subsubbody begin}{\large}
+
+\setbeamertemplate{enumerate item}{\large\insertenumlabel.}
+\setbeamertemplate{enumerate subitem}{\large\insertenumlabel.\insertsubenumlabel}
+\setbeamertemplate{enumerate subsubitem}{%
+    \large\insertenumlabel.\insertsubenumlabel.\insertsubsubenumlabel}
+\setbeamertemplate{navigation symbols}{}  % no navigation on a poster
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\setbeamertemplate{block begin}{
+  \vskip.75ex
+  \begin{beamercolorbox}[rounded=true,shadow=true,leftskip=1cm,colsep*=.75ex]{block title}%
+    \usebeamerfont*{block title}\insertblocktitle
+  \end{beamercolorbox}%
+  {\ifbeamercolorempty[bg]{block body}{}{\nointerlineskip\vskip-0.5pt}}%
+  \usebeamerfont{block body}%
+  \begin{beamercolorbox}[rounded=true,shadow=true,colsep*=.75ex,sep=.75ex,vmode]{block body}%
+    \ifbeamercolorempty[bg]{block body}{\vskip-.25ex}{\vskip-.75ex}\vbox{}%
+  }
+  \setbeamertemplate{block end}{
+  \end{beamercolorbox}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\setbeamertemplate{headline}{
+  \leavevmode
+
+  \begin{beamercolorbox}[wd=\paperwidth]{headline}
+    \begin{columns}[T]
+      \begin{column}{10mm}
+        \vskip1cm
+        \vskip1.5cm
+      \end{column}
+      \begin{column}{800mm}
+        \vskip4ex
+        \raggedleft{}
+        \usebeamercolor{title in headline}{\setstretch{1.2}\color{fg}\textbf{\LARGE{\inserttitle}\\}}
+        \vskip3ex
+      \end{column}
+      \begin{column}{30mm}
+        \vskip1cm
+        \vskip1.5cm
+      \end{column}
+    \end{columns}\\
+    \begin{columns}[b]
+      \begin{column}{10mm}
+        \vskip1cm
+        \vskip1.5cm
+      \end{column}
+      \begin{column}{650mm}
+        \usebeamercolor{author in headline}{\color{fg}\large{\insertauthor}\\}
+        \vskip2ex
+        \usebeamercolor{institute in headline}{\color{fg}\large{\insertinstitute}\\[1ex]}
+        \vskip2ex
+      \end{column}
+      \begin{column}{30mm}
+        \vskip1cm
+        \vskip1.5cm
+      \end{column}
+      \begin{column}{120mm}
+        \includegraphics[width=12cm,keepaspectratio]{UCL-logo.pdf}
+      \end{column}
+      \begin{column}{30mm}
+        \vskip1cm
+        \vskip1.5cm
+      \end{column}
+    \end{columns}
+  \end{beamercolorbox}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\setbeamertemplate{footline}{
+  \begin{beamercolorbox}[wd=\paperwidth]{upper separation line foot}
+    \rule{0pt}{2pt}
+  \end{beamercolorbox}
+
+  \leavevmode%
+  \hbox{\begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm plus1fill,rightskip=.3cm]{author in head/foot}%
+      \texttt{\LARGE Footer left}
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm,rightskip=.3cm plus1fil]{title in head/foot}%
+      \texttt{\LARGE Footer right}
+    \end{beamercolorbox}}%
+  \vskip0pt%
+  \begin{beamercolorbox}[wd=\paperwidth]{lower separation line foot}
+    \rule{0pt}{2pt}
+  \end{beamercolorbox}
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\mode<all>
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-PDF-mode: t
+%%% TeX-master: "poster"
+%%% End:

@@ -49,18 +49,18 @@
 
   \begin{block}{KLEA's architecture separates concerns}
     \begin{columns}
-      \begin{column}{0.70\textwidth}
+      \begin{column}{0.75\textwidth}
         \begin{itemize}
           \item \alert{Separate LLM invocations} for planner, executor and evaluator \cite{Kambhampati2024}.
           \item Each role \alert{only owns} its output (plan, commands, review).
           \item Plan steps and success criteria are fixed \alert{before} execution.
+          \item Evaluator \alert{independently} ascertains success/failure and provides feedback to planner/executor.
           \item Prevents bias leakage and ``gaming'' of success criteria.
-          \item Capabilities supplied by MCP tools, not hard-coded; \texttt{read\_only}/\texttt{full} access and sandboxed execution with a wall-clock backstop.
         \end{itemize}
         \vspace{1ex}
         \alert{Strengthens} the correctness guarantee.
       \end{column}
-      \begin{column}{0.25\textwidth}
+      \begin{column}{0.20\textwidth}
         \centering
         \includegraphics[width=\textwidth,keepaspectratio]{klea-arch.png}
       \end{column}
@@ -69,19 +69,18 @@
 
   \begin{block}{Anchoring LLMs in curated evidence}
     \begin{columns}
-      \begin{column}{0.73\textwidth}
+      \begin{column}{0.75\textwidth}
         \begin{itemize}
           \item General agents rely on parametric memory and decide when to look things up: \alert{hallucination-prone}.
-          \item KLEA nodes must \alert{reference evidence} or \alert{fail to proceed} and ask the user for sources.
-          \item Multi-domain knowledge stores with query classification and routing.
-          \item Hybrid dense-vector + BM25 retrieval fused with Reciprocal Rank Fusion and a recency tiebreaker.
-          \item Docling ingestion with OCR and DOI metadata via Crossref/OpenAlex/Semantic Scholar; pluggable Chroma/Qdrant/PGVector stores.
+          \item KLEA nodes must \alert{reference evidence} or \alert{fail to proceed} (and ask the user for sources).
+          \item Integrates multi-domain knowledge stores; hybrid retrieval: vector + BM25 (full text).
+          \item Provides tools for creating stores from documentation (including academic papers); adds DOI/bibliographic metadata from Crossref/OpenAlex/Semantic Scholar.
           \item Evaluation loop flags ungrounded fallback.
         \end{itemize}
         \vspace{1ex}
         Provides a reference/provenance chain; \alert{further strengthens} correctness.
       \end{column}
-      \begin{column}{0.25\textwidth}
+      \begin{column}{0.20\textwidth}
         \centering
         \includegraphics[width=\textwidth,keepaspectratio]{klea-arch-info.png}
       \end{column}
@@ -90,24 +89,27 @@
 
   \begin{block}{Where we are now and outlook}
     \begin{columns}
-      \begin{column}{0.48\textwidth}
-      \includegraphics[width=\textwidth,keepaspectratio]{klea-screenshot.png}
-      \end{column}
-      \begin{column}{0.48\textwidth}
+      \begin{column}{0.40\textwidth}
         \begin{itemize}
+          \item \alert{Retrieval Augmented Generation (RAG)} pipeline ready today: \texttt{pip install klea-rag}.
+          \item \alert{Bring-your-own LLM} (OpenAI-compatible, Anthropic, HuggingFace, custom, local) with runtime switching.
           \item \alert{General task agent}: in QA/testing, pending release.
-          \item \alert{Scientific mode}: in progress, benchmarking.
-          \item Release expected around the new year.
-          \item RAG pipeline ready today; agent under active development.
-          \item Interfaces: CLI, FastAPI server, NiceGUI web UI, Streamlit, TUI.
-          \item Bring-your-own LLM (OpenAI-compatible, Anthropic, HuggingFace, custom) with runtime switching and prompt caching.
-          \item NeuroML MCP tools: validation, OSB/NeuroML-DB lookups, sandboxed code execution.
+          \item \alert{Scientific mode}: in progress.
+          \item \alert{Benchmarking}: in progress.
+          \item Contributions, collaborations, use-cases welcome.
+          \item Current testing/integration platforms:
         \end{itemize}
+      \end{column}
+      \begin{column}{0.58\textwidth}
+      \includegraphics[width=\textwidth,keepaspectratio]{klea-screenshot.png}
       \end{column}
     \end{columns}
     \vspace{1ex}
     \begin{center}
-    BioFAIR-funded \textbullet{} MIT licence \textbullet{} Contributions \& collaborations welcome.
+      \includegraphics[height=6ex,keepaspectratio]{biofair-logo}\qquad{}\qquad{}
+      \includegraphics[height=6ex,keepaspectratio]{logo-large}\qquad{}\qquad{}
+      \includegraphics[height=6ex,keepaspectratio]{OSB logo new dark}\qquad{}\qquad{}
+      \includegraphics[height=6ex,keepaspectratio]{OpenWormLogo}
     \end{center}
   \end{block}
 

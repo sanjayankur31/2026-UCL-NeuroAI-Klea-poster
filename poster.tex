@@ -18,7 +18,7 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, arrows}
 \usepackage[natbib=false,backend=biber,sorting=nyt,style=nature]{biblatex}
-\addbibresource{masterbib.bib}
+\addbibresource{/home/asinha/Documents/01_Readables/00_research_papers/bibliography/masterbib.bib}
 \usepackage[orientation=portrait,size=a1,debug,scale=1.3]{beamerposter}
 \graphicspath{{./figures/}{./images/}{/home/asinha/Documents/02_Code/00_mine/20261111-neuroai-klea/99_images/}}
 \renewcommand{\figurename}{}
@@ -32,7 +32,7 @@
     \begin{columns}
       \begin{column}{0.70\textwidth}
         \begin{itemize}
-          \item Standard coding agents use a flat ReAct loop: the same LLM \alert{hypothesizes}, \alert{runs analyses} and \alert{reviews completion}.
+          \item Standard coding agents use a flat ReAct loop: the same LLM \alert{hypothesizes}, \alert{runs analyses} and \alert{reviews completion} \cite{Prasad2024}.
           \item Assumptions and biases from planning persist into evaluation.
           \item Completion is tested empirically (unit tests), i.e. black-box testing.
           \item Correctness is still left to the user to verify---like \alert{\emph{reviewing your own paper}}.
@@ -51,7 +51,7 @@
     \begin{columns}
       \begin{column}{0.70\textwidth}
         \begin{itemize}
-          \item \alert{Separate LLM invocations} for planner, executor and evaluator.
+          \item \alert{Separate LLM invocations} for planner, executor and evaluator \cite{Kambhampati2024}.
           \item Each role \alert{only owns} its output (plan, commands, review).
           \item Plan steps and success criteria are fixed \alert{before} execution.
           \item Prevents bias leakage and ``gaming'' of success criteria.

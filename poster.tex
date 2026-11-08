@@ -1,0 +1,119 @@
+\documentclass[
+  final,
+  hyperref={colorlinks,linkcolor=UCLLightBlue,urlcolor=UCLLightBlue}
+  ]{beamer}
+\mode<presentation> {
+  \usetheme{UCL}
+}
+\usepackage{lipsum}
+\usepackage{subcaption}
+\captionsetup{font=normalsize,labelfont={color=blue,normalsize},compatibility=false,justification=centering}
+\usepackage{type1cm}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm, amssymb, latexsym}
+\usepackage{multirow}
+\usepackage{csquotes}
+\usepackage{roboto}
+\boldmath{}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, arrows}
+\usepackage[natbib=false,backend=biber,sorting=nyt,style=nature]{biblatex}
+\addbibresource{masterbib.bib}
+\usepackage[orientation=portrait,size=a1,debug,scale=1.3]{beamerposter}
+\graphicspath{{./figures/}{./images/}{/home/asinha/Documents/02_Code/00_mine/20261111-neuroai-klea/99_images/}}
+\renewcommand{\figurename}{}
+
+\title[KLEA]{\Huge KLEA: Knowledge vaLidated Expert AI Assistant for neuroscience}
+\author{Ankur Sinha\textsuperscript{1}, Khanak Khandelwal\textsuperscript{2}, Padraig Gleeson\textsuperscript{1}}
+\institute[Inst]{\textsuperscript{1}Gleeson Lab, University College London; \textsuperscript{2}Indian Institute of Technology Jodhpur, India;}
+\begin{document}
+\begin{frame}{}
+  \begin{block}{AI agents: completion is not correctness}
+    \begin{columns}
+      \begin{column}{0.70\textwidth}
+        \begin{itemize}
+          \item Standard coding agents use a flat ReAct loop: the same LLM \alert{hypothesizes}, \alert{runs analyses} and \alert{reviews completion}.
+          \item Assumptions and biases from planning persist into evaluation.
+          \item Completion is tested empirically (unit tests), i.e. black-box testing.
+          \item Correctness is still left to the user to verify---like \alert{\emph{reviewing your own paper}}.
+        \end{itemize}
+        \vspace{1ex}
+        \alert{Weak} guarantee of correctness.
+      \end{column}
+      \begin{column}{0.27\textwidth}
+        \centering
+        \includegraphics[width=\textwidth,keepaspectratio]{flat-react-loop.png}
+      \end{column}
+    \end{columns}
+  \end{block}
+
+  \begin{block}{KLEA's architecture separates concerns}
+    \begin{columns}
+      \begin{column}{0.70\textwidth}
+        \begin{itemize}
+          \item \alert{Separate LLM invocations} for planner, executor and evaluator.
+          \item Each role \alert{only owns} its output (plan, commands, review).
+          \item Plan steps and success criteria are fixed \alert{before} execution.
+          \item Prevents bias leakage and ``gaming'' of success criteria.
+          \item Capabilities supplied by MCP tools, not hard-coded; \texttt{read\_only}/\texttt{full} access and sandboxed execution with a wall-clock backstop.
+        \end{itemize}
+        \vspace{1ex}
+        \alert{Strengthens} the correctness guarantee.
+      \end{column}
+      \begin{column}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth,keepaspectratio]{klea-arch.png}
+      \end{column}
+    \end{columns}
+  \end{block}
+
+  \begin{block}{Anchoring LLMs in curated evidence}
+    \begin{columns}
+      \begin{column}{0.73\textwidth}
+        \begin{itemize}
+          \item General agents rely on parametric memory and decide when to look things up: \alert{hallucination-prone}.
+          \item KLEA nodes must \alert{reference evidence} or \alert{fail to proceed} and ask the user for sources.
+          \item Multi-domain knowledge stores with query classification and routing.
+          \item Hybrid dense-vector + BM25 retrieval fused with Reciprocal Rank Fusion and a recency tiebreaker.
+          \item Docling ingestion with OCR and DOI metadata via Crossref/OpenAlex/Semantic Scholar; pluggable Chroma/Qdrant/PGVector stores.
+          \item Evaluation loop flags ungrounded fallback.
+        \end{itemize}
+        \vspace{1ex}
+        Provides a reference/provenance chain; \alert{further strengthens} correctness.
+      \end{column}
+      \begin{column}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth,keepaspectratio]{klea-arch-info.png}
+      \end{column}
+    \end{columns}
+  \end{block}
+
+  \begin{block}{Where we are now and outlook}
+    \begin{columns}
+      \begin{column}{0.48\textwidth}
+      \includegraphics[width=\textwidth,keepaspectratio]{klea-screenshot.png}
+      \end{column}
+      \begin{column}{0.48\textwidth}
+        \begin{itemize}
+          \item \alert{General task agent}: in QA/testing, pending release.
+          \item \alert{Scientific mode}: in progress, benchmarking.
+          \item Release expected around the new year.
+          \item RAG pipeline ready today; agent under active development.
+          \item Interfaces: CLI, FastAPI server, NiceGUI web UI, Streamlit, TUI.
+          \item Bring-your-own LLM (OpenAI-compatible, Anthropic, HuggingFace, custom) with runtime switching and prompt caching.
+          \item NeuroML MCP tools: validation, OSB/NeuroML-DB lookups, sandboxed code execution.
+        \end{itemize}
+      \end{column}
+    \end{columns}
+    \vspace{1ex}
+    \begin{center}
+    BioFAIR-funded \textbullet{} MIT licence \textbullet{} Contributions \& collaborations welcome.
+    \end{center}
+  \end{block}
+
+  \begin{block}{References}
+    \renewcommand*{\bibfont}{\footnotesize}
+    \printbibliography%
+  \end{block}
+\end{frame}
+\end{document}

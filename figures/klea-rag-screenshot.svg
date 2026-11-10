@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   class="rich-terminal"
+   viewBox="0 0 1678 830.8"
+   version="1.1"
+   id="svg434"
+   sodipodi:docname="klea-rag-screenshot.svg"
+   inkscape:export-filename="klea-rag-screenshot.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview434"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.49463647"
+     inkscape:cx="839"
+     inkscape:cy="414.44578"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg434" />
+  <!-- Generated with Rich https://www.textualize.io -->
+  <style
+     id="style1">
+
+    @font-face {
+        font-family: &quot;Fira Code&quot;;
+        src: local(&quot;FiraCode-Regular&quot;),
+                url(&quot;https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2&quot;) format(&quot;woff2&quot;),
+                url(&quot;https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff&quot;) format(&quot;woff&quot;);
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: &quot;Fira Code&quot;;
+        src: local(&quot;FiraCode-Bold&quot;),
+                url(&quot;https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2&quot;) format(&quot;woff2&quot;),
+                url(&quot;https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff&quot;) format(&quot;woff&quot;);
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-1941371040-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-1941371040-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-1941371040-r1 { fill: #c5c8c6 }
+.terminal-1941371040-r2 { fill: #e0e0e0;font-weight: bold }
+.terminal-1941371040-r3 { fill: #e0e0e0 }
+.terminal-1941371040-r4 { fill: #9e9e9e }
+.terminal-1941371040-r5 { fill: #a7abaf }
+.terminal-1941371040-r6 { fill: #1e1e1e }
+.terminal-1941371040-r7 { fill: #e1e3e5;font-weight: bold }
+.terminal-1941371040-r8 { fill: #121212 }
+.terminal-1941371040-r9 { fill: #000000 }
+.terminal-1941371040-r10 { fill: #f4005f;font-weight: bold }
+.terminal-1941371040-r11 { fill: #58d1eb }
+.terminal-1941371040-r12 { fill: #a5a5a5 }
+.terminal-1941371040-r13 { fill: #757f88 }
+    </style>
+  <defs
+     id="defs32">
+    <clipPath
+       id="terminal-1941371040-clip-terminal">
+      <rect
+         x="0"
+         y="0"
+         width="1658.1999999999998"
+         height="779.8"
+         id="rect1" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-0">
+      <rect
+         x="0"
+         y="1.5"
+         width="1659.2"
+         height="24.65"
+         id="rect2" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-1">
+      <rect
+         x="0"
+         y="25.9"
+         width="1659.2"
+         height="24.65"
+         id="rect3" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-2">
+      <rect
+         x="0"
+         y="50.3"
+         width="1659.2"
+         height="24.65"
+         id="rect4" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-3">
+      <rect
+         x="0"
+         y="74.7"
+         width="1659.2"
+         height="24.65"
+         id="rect5" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-4">
+      <rect
+         x="0"
+         y="99.1"
+         width="1659.2"
+         height="24.65"
+         id="rect6" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-5">
+      <rect
+         x="0"
+         y="123.5"
+         width="1659.2"
+         height="24.65"
+         id="rect7" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-6">
+      <rect
+         x="0"
+         y="147.9"
+         width="1659.2"
+         height="24.65"
+         id="rect8" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-7">
+      <rect
+         x="0"
+         y="172.3"
+         width="1659.2"
+         height="24.65"
+         id="rect9" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-8">
+      <rect
+         x="0"
+         y="196.7"
+         width="1659.2"
+         height="24.65"
+         id="rect10" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-9">
+      <rect
+         x="0"
+         y="221.1"
+         width="1659.2"
+         height="24.65"
+         id="rect11" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-10">
+      <rect
+         x="0"
+         y="245.5"
+         width="1659.2"
+         height="24.65"
+         id="rect12" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-11">
+      <rect
+         x="0"
+         y="269.9"
+         width="1659.2"
+         height="24.65"
+         id="rect13" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-12">
+      <rect
+         x="0"
+         y="294.3"
+         width="1659.2"
+         height="24.65"
+         id="rect14" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-13">
+      <rect
+         x="0"
+         y="318.7"
+         width="1659.2"
+         height="24.65"
+         id="rect15" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-14">
+      <rect
+         x="0"
+         y="343.1"
+         width="1659.2"
+         height="24.65"
+         id="rect16" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-15">
+      <rect
+         x="0"
+         y="367.5"
+         width="1659.2"
+         height="24.65"
+         id="rect17" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-16">
+      <rect
+         x="0"
+         y="391.9"
+         width="1659.2"
+         height="24.65"
+         id="rect18" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-17">
+      <rect
+         x="0"
+         y="416.3"
+         width="1659.2"
+         height="24.65"
+         id="rect19" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-18">
+      <rect
+         x="0"
+         y="440.7"
+         width="1659.2"
+         height="24.65"
+         id="rect20" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-19">
+      <rect
+         x="0"
+         y="465.1"
+         width="1659.2"
+         height="24.65"
+         id="rect21" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-20">
+      <rect
+         x="0"
+         y="489.5"
+         width="1659.2"
+         height="24.65"
+         id="rect22" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-21">
+      <rect
+         x="0"
+         y="513.9"
+         width="1659.2"
+         height="24.65"
+         id="rect23" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-22">
+      <rect
+         x="0"
+         y="538.3"
+         width="1659.2"
+         height="24.65"
+         id="rect24" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-23">
+      <rect
+         x="0"
+         y="562.7"
+         width="1659.2"
+         height="24.65"
+         id="rect25" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-24">
+      <rect
+         x="0"
+         y="587.1"
+         width="1659.2"
+         height="24.65"
+         id="rect26" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-25">
+      <rect
+         x="0"
+         y="611.5"
+         width="1659.2"
+         height="24.65"
+         id="rect27" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-26">
+      <rect
+         x="0"
+         y="635.9"
+         width="1659.2"
+         height="24.65"
+         id="rect28" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-27">
+      <rect
+         x="0"
+         y="660.3"
+         width="1659.2"
+         height="24.65"
+         id="rect29" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-28">
+      <rect
+         x="0"
+         y="684.7"
+         width="1659.2"
+         height="24.65"
+         id="rect30" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-29">
+      <rect
+         x="0"
+         y="709.1"
+         width="1659.2"
+         height="24.65"
+         id="rect31" />
+    </clipPath>
+    <clipPath
+       id="terminal-1941371040-line-30">
+      <rect
+         x="0"
+         y="733.5"
+         width="1659.2"
+         height="24.65"
+         id="rect32" />
+    </clipPath>
+  </defs>
+  <rect
+     fill="#292929"
+     stroke="rgba(255,255,255,0.35)"
+     stroke-width="1"
+     x="1"
+     y="1"
+     width="1676"
+     height="828.8"
+     rx="8"
+     id="rect33" />
+  <text
+     class="terminal-1941371040-title"
+     fill="#c5c8c6"
+     text-anchor="middle"
+     x="838"
+     y="27"
+     id="text33">KleaTuiApp</text>
+  <g
+     transform="translate(26,22)"
+     id="g35">
+    <circle
+       cx="0"
+       cy="0"
+       r="7"
+       fill="#ff5f57"
+       id="circle33" />
+    <circle
+       cx="22"
+       cy="0"
+       r="7"
+       fill="#febc2e"
+       id="circle34" />
+    <circle
+       cx="44"
+       cy="0"
+       r="7"
+       fill="#28c840"
+       id="circle35" />
+  </g>
+  <g
+     transform="translate(9, 41)"
+     clip-path="url(#terminal-1941371040-clip-terminal)"
+     id="g434">
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="1.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect35" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="1.5"
+       width="512.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect36" />
+    <rect
+       fill="#1e1e1e"
+       x="524.6"
+       y="1.5"
+       width="48.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect37" />
+    <rect
+       fill="#1e1e1e"
+       x="573.4"
+       y="1.5"
+       width="61"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect38" />
+    <rect
+       fill="#1e1e1e"
+       x="634.4"
+       y="1.5"
+       width="85.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect39" />
+    <rect
+       fill="#1e1e1e"
+       x="719.8"
+       y="1.5"
+       width="512.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect40" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="1.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect41" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="1.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect42" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="1.5"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect43" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="1.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect44" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="25.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect45" />
+    <rect
+       fill="#192b39"
+       x="12.2"
+       y="25.9"
+       width="1195.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect46" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="25.9"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect47" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="25.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect48" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="25.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect49" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="25.9"
+       width="219.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect50" />
+    <rect
+       fill="#242f38"
+       x="1476.2"
+       y="25.9"
+       width="170.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect51" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="25.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect52" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="50.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect53" />
+    <rect
+       fill="#192b39"
+       x="12.2"
+       y="50.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect54" />
+    <rect
+       fill="#192b39"
+       x="24.4"
+       y="50.3"
+       width="414.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect55" />
+    <rect
+       fill="#192b39"
+       x="439.2"
+       y="50.3"
+       width="756.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect56" />
+    <rect
+       fill="#192b39"
+       x="1195.6"
+       y="50.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect57" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="50.3"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect58" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="50.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect59" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="50.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect60" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="50.3"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect61" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="50.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect62" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="74.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect63" />
+    <rect
+       fill="#192b39"
+       x="12.2"
+       y="74.7"
+       width="1195.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect64" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="74.7"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect65" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="74.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect66" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="74.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect67" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="74.7"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect68" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="74.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect69" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="99.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect70" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="99.1"
+       width="1195.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect71" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="99.1"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect72" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="99.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect73" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="99.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect74" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="99.1"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect75" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="99.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect76" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="123.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect77" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="123.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect78" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="123.5"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect79" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="123.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect80" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="123.5"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect81" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="123.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect82" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="123.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect83" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="123.5"
+       width="97.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect84" />
+    <rect
+       fill="#242f38"
+       x="1354.2"
+       y="123.5"
+       width="292.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect85" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="123.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect86" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="147.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect87" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="147.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect88" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="147.9"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect89" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="147.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect90" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="147.9"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect91" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="147.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect92" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="147.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect93" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="147.9"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect94" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="147.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect95" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="172.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect96" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="172.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect97" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="172.3"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect98" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="172.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect99" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="172.3"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect100" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="172.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect101" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="172.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect102" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="172.3"
+       width="256.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect103" />
+    <rect
+       fill="#242f38"
+       x="1512.8"
+       y="172.3"
+       width="134.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect104" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="172.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect105" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="196.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect106" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="196.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect107" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="196.7"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect108" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="196.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect109" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="196.7"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect110" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="196.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect111" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="196.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect112" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="196.7"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect113" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="196.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect114" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="221.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect115" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="221.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect116" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="221.1"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect117" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="221.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect118" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="221.1"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect119" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="221.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect120" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="221.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect121" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="221.1"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect122" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="221.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect123" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="245.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect124" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="245.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect125" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="245.5"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect126" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="245.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect127" />
+    <rect
+       fill="#003054"
+       x="1207.8"
+       y="245.5"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect128" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="245.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect129" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="245.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect130" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="245.5"
+       width="244"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect131" />
+    <rect
+       fill="#242f38"
+       x="1500.6"
+       y="245.5"
+       width="146.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect132" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="245.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect133" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="269.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect134" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="269.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect135" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="269.9"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect136" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="269.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect137" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="269.9"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect138" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="269.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect139" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="269.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect140" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="269.9"
+       width="85.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect141" />
+    <rect
+       fill="#242f38"
+       x="1342"
+       y="269.9"
+       width="305"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect142" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="269.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect143" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="294.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect144" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="294.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect145" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="294.3"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect146" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="294.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect147" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="294.3"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect148" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="294.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect149" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="294.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect150" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="294.3"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect151" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="294.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect152" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="318.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect153" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="318.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect154" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="318.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect155" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="318.7"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect156" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="318.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect157" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="318.7"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect158" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="318.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect159" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="318.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect160" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="318.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect161" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="318.7"
+       width="353.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect162" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="318.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect163" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="343.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect164" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="343.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect165" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="343.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect166" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="343.1"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect167" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="343.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect168" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="343.1"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect169" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="343.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect170" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="343.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect171" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="343.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect172" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="343.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect173" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="343.1"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect174" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="343.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect175" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="367.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect176" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="367.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect177" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="367.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect178" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="367.5"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect179" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="367.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect180" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="367.5"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect181" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="367.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect182" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="367.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect183" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="367.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect184" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="367.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect185" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="367.5"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect186" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="367.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect187" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="391.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect188" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="391.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect189" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="391.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect190" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="391.9"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect191" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="391.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect192" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="391.9"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect193" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="391.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect194" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="391.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect195" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="391.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect196" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="391.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect197" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="391.9"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect198" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="391.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect199" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="416.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect200" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="416.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect201" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="416.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect202" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="416.3"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect203" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="416.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect204" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="416.3"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect205" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="416.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect206" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="416.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect207" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="416.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect208" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="416.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect209" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="416.3"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect210" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="416.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect211" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="440.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect212" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="440.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect213" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="440.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect214" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="440.7"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect215" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="440.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect216" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="440.7"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect217" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="440.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect218" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="440.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect219" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="440.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect220" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="440.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect221" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="440.7"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect222" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="440.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect223" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="465.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect224" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="465.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect225" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="465.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect226" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="465.1"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect227" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="465.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect228" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="465.1"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect229" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="465.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect230" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="465.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect231" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="465.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect232" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="465.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect233" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="465.1"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect234" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="465.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect235" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="489.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect236" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="489.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect237" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="489.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect238" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="489.5"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect239" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="489.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect240" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="489.5"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect241" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="489.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect242" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="489.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect243" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="489.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect244" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="489.5"
+       width="353.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect245" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="489.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect246" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="513.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect247" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="513.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect248" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="513.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect249" />
+    <rect
+       fill="#1e1e1e"
+       x="61"
+       y="513.9"
+       width="1134.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect250" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="513.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect251" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="513.9"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect252" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="513.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect253" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="513.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect254" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="513.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect255" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="513.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect256" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="513.9"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect257" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="513.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect258" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="538.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect259" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="538.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect260" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="538.3"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect261" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="538.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect262" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="538.3"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect263" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="538.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect264" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="538.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect265" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="538.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect266" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="538.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect267" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="538.3"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect268" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="538.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect269" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="562.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect270" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="562.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect271" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="562.7"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect272" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="562.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect273" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="562.7"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect274" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="562.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect275" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="562.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect276" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="562.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect277" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="562.7"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect278" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="562.7"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect279" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="562.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect280" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="587.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect281" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="587.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect282" />
+    <rect
+       fill="#1e1e1e"
+       x="24.4"
+       y="587.1"
+       width="1171.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect283" />
+    <rect
+       fill="#1e1e1e"
+       x="1195.6"
+       y="587.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect284" />
+    <rect
+       fill="#000000"
+       x="1207.8"
+       y="587.1"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect285" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="587.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect286" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="587.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect287" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="587.1"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect288" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="587.1"
+       width="353.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect289" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="587.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect290" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="611.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect291" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="611.5"
+       width="24.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect292" />
+    <rect
+       fill="#1e1e1e"
+       x="36.6"
+       y="611.5"
+       width="1195.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect293" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="611.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect294" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="611.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect295" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="611.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect296" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="611.5"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect297" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="611.5"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect298" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="611.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect299" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="635.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect300" />
+    <rect
+       fill="#192b39"
+       x="12.2"
+       y="635.9"
+       width="1220"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect301" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="635.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect302" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="635.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect303" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="635.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect304" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="635.9"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect305" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="635.9"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect306" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="635.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect307" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="660.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect308" />
+    <rect
+       fill="#192b39"
+       x="12.2"
+       y="660.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect309" />
+    <rect
+       fill="#192b39"
+       x="24.4"
+       y="660.3"
+       width="475.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect310" />
+    <rect
+       fill="#192b39"
+       x="500.2"
+       y="660.3"
+       width="719.8"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect311" />
+    <rect
+       fill="#192b39"
+       x="1220"
+       y="660.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect312" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="660.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect313" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="660.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect314" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="660.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect315" />
+    <rect
+       fill="#242f38"
+       x="1293.2"
+       y="660.3"
+       width="36.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect316" />
+    <rect
+       fill="#242f38"
+       x="1329.8"
+       y="660.3"
+       width="317.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect317" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="660.3"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect318" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="684.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect319" />
+    <rect
+       fill="#192b39"
+       x="12.2"
+       y="684.7"
+       width="1220"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect320" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="684.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect321" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="684.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect322" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="684.7"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect323" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="684.7"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect324" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="709.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect325" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="709.1"
+       width="1220"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect326" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="709.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect327" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="709.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect328" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="709.1"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect329" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="709.1"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect330" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="733.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect331" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="733.5"
+       width="1122.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect332" />
+    <rect
+       fill="#1e1e1e"
+       x="1134.6"
+       y="733.5"
+       width="97.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect333" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="733.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect334" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="733.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect335" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="733.5"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect336" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="733.5"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect337" />
+    <rect
+       fill="#1e1e1e"
+       x="0"
+       y="757.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect338" />
+    <rect
+       fill="#1e1e1e"
+       x="12.2"
+       y="757.9"
+       width="451.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect339" />
+    <rect
+       fill="#1e1e1e"
+       x="463.6"
+       y="757.9"
+       width="768.6"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect340" />
+    <rect
+       fill="#1e1e1e"
+       x="1232.2"
+       y="757.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect341" />
+    <rect
+       fill="#242f38"
+       x="1244.4"
+       y="757.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect342" />
+    <rect
+       fill="#242f38"
+       x="1256.6"
+       y="757.9"
+       width="390.4"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect343" />
+    <rect
+       fill="#242f38"
+       x="1647"
+       y="757.9"
+       width="12.2"
+       height="24.65"
+       shape-rendering="crispEdges"
+       id="rect344" />
+    <g
+       class="terminal-1941371040-matrix"
+       id="g433">
+      <text
+         class="terminal-1941371040-r2"
+         x="524.6"
+         y="20"
+         textLength="48.8"
+         clip-path="url(#terminal-1941371040-line-0)"
+         id="text344">Chat</text>
+      <text
+         class="terminal-1941371040-r3"
+         x="573.4"
+         y="20"
+         textLength="61"
+         clip-path="url(#terminal-1941371040-line-0)"
+         id="text345">  |  </text>
+      <text
+         class="terminal-1941371040-r4"
+         x="634.4"
+         y="20"
+         textLength="85.4"
+         clip-path="url(#terminal-1941371040-line-0)"
+         id="text346">Inspect</text>
+      <text
+         class="terminal-1941371040-r5"
+         x="1256.6"
+         y="20"
+         textLength="390.4"
+         clip-path="url(#terminal-1941371040-line-0)"
+         id="text347">KLEA RAG | http://127.0.0.1:8005</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="20"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-0)"
+         id="text348" />
+      <text
+         class="terminal-1941371040-r5"
+         x="1256.6"
+         y="44.4"
+         textLength="219.6"
+         clip-path="url(#terminal-1941371040-line-1)"
+         id="text349">Chat: Cerise Whale</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="44.4"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-1)"
+         id="text350" />
+      <text
+         class="terminal-1941371040-r7"
+         x="24.4"
+         y="68.8"
+         textLength="414.8"
+         clip-path="url(#terminal-1941371040-line-2)"
+         id="text351">How can I simulate NeuroML models?</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="68.8"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-2)"
+         id="text352" />
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="93.2"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-3)"
+         id="text353" />
+      <text
+         class="terminal-1941371040-r8"
+         x="1256.6"
+         y="117.6"
+         textLength="390.4"
+         clip-path="url(#terminal-1941371040-line-4)"
+         id="text354">▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="117.6"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-4)"
+         id="text355" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="142"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-5)"
+         id="text356">NeuroML models are simulator-independent: their NeuroML/LEMS descriptions can be translated into</text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1256.6"
+         y="142"
+         textLength="97.6"
+         clip-path="url(#terminal-1941371040-line-5)"
+         id="text357">▶ Models</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="142"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-5)"
+         id="text358" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="166.4"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-6)"
+         id="text359">simulator-specific formats, so the same model can be simulated by several engines without       </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="166.4"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-6)"
+         id="text360" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="190.8"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-7)"
+         id="text361">modifying the model itself. pyNeuroML provides access to all available simulation options, both </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1256.6"
+         y="190.8"
+         textLength="256.2"
+         clip-path="url(#terminal-1941371040-line-7)"
+         id="text362">13,293 in / 1,664 out</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="190.8"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-7)"
+         id="text363" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="215.2"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-8)"
+         id="text364">from the command line and through function calls in Python scripts; the primary tool for running</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="215.2"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-8)"
+         id="text365" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="239.6"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-9)"
+         id="text366">simulations via different engines is jNeuroML, which is included in pyNeuroML.                  </text>
+      <text
+         class="terminal-1941371040-r8"
+         x="1256.6"
+         y="239.6"
+         textLength="390.4"
+         clip-path="url(#terminal-1941371040-line-9)"
+         id="text367">▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="239.6"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-9)"
+         id="text368" />
+      <text
+         class="terminal-1941371040-r9"
+         x="1207.8"
+         y="264"
+         textLength="24.4"
+         clip-path="url(#terminal-1941371040-line-10)"
+         id="text369">▄▄</text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1256.6"
+         y="264"
+         textLength="244"
+         clip-path="url(#terminal-1941371040-line-10)"
+         id="text370">▼ Reference Material</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="264"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-10)"
+         id="text371" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="288.4"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-11)"
+         id="text372">Five broad categories of simulation route exist:                                                </text>
+      <text
+         class="terminal-1941371040-r10"
+         x="1256.6"
+         y="288.4"
+         textLength="85.4"
+         clip-path="url(#terminal-1941371040-line-11)"
+         id="text373">NeuroML</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="288.4"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-11)"
+         id="text374" />
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="312.8"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-12)"
+         id="text375" />
+      <text
+         class="terminal-1941371040-r11"
+         x="24.4"
+         y="337.2"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-13)"
+         id="text376"> 1 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="337.2"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-13)"
+         id="text377">Reference NeuroML/LEMS simulators: jLEMS, jNeuroML and PyLEMS. These can simulate all LEMS   </text>
+      <text
+         class="terminal-1941371040-r11"
+         x="1256.6"
+         y="337.2"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-13)"
+         id="text378"> 1 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1293.2"
+         y="337.2"
+         textLength="353.8"
+         clip-path="url(#terminal-1941371040-line-13)"
+         id="text379">[1.00]                       </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="337.2"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-13)"
+         id="text380" />
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="361.6"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-14)"
+         id="text381">models and most NeuroML models, but they cannot simulate multi-compartmental neurons.        </text>
+      <text
+         class="terminal-1941371040-r2"
+         x="1293.2"
+         y="361.6"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-14)"
+         id="text382"> • </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="361.6"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-14)"
+         id="text383">docs:                     </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="361.6"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-14)"
+         id="text384" />
+      <text
+         class="terminal-1941371040-r11"
+         x="24.4"
+         y="386"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-15)"
+         id="text385"> 2 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="386"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-15)"
+         id="text386">Independently developed simulators with native NeuroML support, such as EDEN, which was      </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="386"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-15)"
+         id="text387">http://neuroml.org/getting</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="386"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-15)"
+         id="text388" />
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="410.4"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-16)"
+         id="text389">designed from the outset to read NeuroML and LEMS models for efficient parallel simulation.  </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="410.4"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-16)"
+         id="text390">started                   </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="410.4"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-16)"
+         id="text391" />
+      <text
+         class="terminal-1941371040-r11"
+         x="24.4"
+         y="434.8"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-17)"
+         id="text392"> 3 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="434.8"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-17)"
+         id="text393">Simulators that import or translate NeuroML to their own internal formats, such as NetPyNE,  </text>
+      <text
+         class="terminal-1941371040-r2"
+         x="1293.2"
+         y="434.8"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-17)"
+         id="text394"> • </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="434.8"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-17)"
+         id="text395">doi:                      </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="434.8"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-17)"
+         id="text396" />
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="459.2"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-18)"
+         id="text397">MOOSE and N2A.                                                                               </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="459.2"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-18)"
+         id="text398">https://doi.org/10.7554/el</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="459.2"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-18)"
+         id="text399" />
+      <text
+         class="terminal-1941371040-r11"
+         x="24.4"
+         y="483.6"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-19)"
+         id="text400"> 4 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="483.6"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-19)"
+         id="text401">Simulators supported through generation of simulator-specific scripts by the core NeuroML    </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="483.6"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-19)"
+         id="text402">ife.95135                 </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="483.6"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-19)"
+         id="text403" />
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="508"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-20)"
+         id="text404">tools (for example NEURON), executed like handwritten scripts.                               </text>
+      <text
+         class="terminal-1941371040-r11"
+         x="1256.6"
+         y="508"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-20)"
+         id="text405"> 2 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1293.2"
+         y="508"
+         textLength="353.8"
+         clip-path="url(#terminal-1941371040-line-20)"
+         id="text406">[0.92]                       </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="508"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-20)"
+         id="text407" />
+      <text
+         class="terminal-1941371040-r11"
+         x="24.4"
+         y="532.4"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-21)"
+         id="text408"> 5 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="61"
+         y="532.4"
+         textLength="1134.6"
+         clip-path="url(#terminal-1941371040-line-21)"
+         id="text409">Export to other standardized formats, allowing simulation or analysis in other packages.     </text>
+      <text
+         class="terminal-1941371040-r2"
+         x="1293.2"
+         y="532.4"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-21)"
+         id="text410"> • </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="532.4"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-21)"
+         id="text411">https://docs.neuroml.org/U</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="532.4"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-21)"
+         id="text412" />
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="556.8"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-22)"
+         id="text413">serdocs/SimulatingNeuroMLM</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="556.8"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-22)"
+         id="text414" />
+      <text
+         class="terminal-1941371040-r3"
+         x="24.4"
+         y="581.2"
+         textLength="1171.2"
+         clip-path="url(#terminal-1941371040-line-23)"
+         id="text415">Practical options:                                                                              </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="581.2"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-23)"
+         id="text416">odels.html                </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="581.2"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-23)"
+         id="text417" />
+      <text
+         class="terminal-1941371040-r11"
+         x="1256.6"
+         y="605.6"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-24)"
+         id="text418"> 3 </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1293.2"
+         y="605.6"
+         textLength="353.8"
+         clip-path="url(#terminal-1941371040-line-24)"
+         id="text419">[0.85]                       </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="605.6"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-24)"
+         id="text420" />
+      <text
+         class="terminal-1941371040-r2"
+         x="1293.2"
+         y="630"
+         textLength="36.6"
+         clip-path="url(#terminal-1941371040-line-25)"
+         id="text421"> • </text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="630"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-25)"
+         id="text422">https://docs.neuroml.org/U</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="630"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-25)"
+         id="text423" />
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="654.4"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-26)"
+         id="text424">serdocs/MultiCompartmentOL</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="654.4"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-26)"
+         id="text425" />
+      <text
+         class="terminal-1941371040-r13"
+         x="24.4"
+         y="678.8"
+         textLength="475.8"
+         clip-path="url(#terminal-1941371040-line-27)"
+         id="text426">Type a query or /command, then Enter...</text>
+      <text
+         class="terminal-1941371040-r3"
+         x="1329.8"
+         y="678.8"
+         textLength="317.2"
+         clip-path="url(#terminal-1941371040-line-27)"
+         id="text427">Mexample.html             </text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="678.8"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-27)"
+         id="text428" />
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="703.2"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-28)"
+         id="text429" />
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="727.6"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-29)"
+         id="text430" />
+      <text
+         class="terminal-1941371040-r12"
+         x="12.2"
+         y="752"
+         textLength="1122.4"
+         clip-path="url(#terminal-1941371040-line-30)"
+         id="text431">Enter send | Ctrl+J newline | / commands | Ctrl+C copy | Ctrl+G stop | Ctrl+R retry | Ctrl+I</text>
+      <text
+         class="terminal-1941371040-r1"
+         x="1659.2"
+         y="752"
+         textLength="12.2"
+         clip-path="url(#terminal-1941371040-line-30)"
+         id="text432" />
+      <text
+         class="terminal-1941371040-r12"
+         x="12.2"
+         y="776.4"
+         textLength="451.4"
+         clip-path="url(#terminal-1941371040-line-31)"
+         id="text433">inspector | Ctrl+Q quit | Ctrl+P more</text>
+    </g>
+  </g>
+</svg>

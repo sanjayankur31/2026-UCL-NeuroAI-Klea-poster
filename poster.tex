@@ -23,18 +23,18 @@
 \graphicspath{{./figures/}{./images/}{/home/asinha/Documents/02_Code/00_mine/20261111-neuroai-klea/99_images/}}
 \renewcommand{\figurename}{}
 
-\title[KLEA]{KLEA: Knowledge vaLidated Expert AI Assistant for neuroscience}
-\author{Ankur Sinha\textsuperscript{1}, Khanak Khandelwal\textsuperscript{2}, Padraig Gleeson\textsuperscript{1}}
-\institute[Inst]{\textsuperscript{1}Gleeson Lab, University College London; \textsuperscript{2}Indian Institute of Technology Jodhpur, India;}
+\title[KLEA]{KLEA:\ Knowledge vaLidated Expert AI Assistant for neuroscience}
+\author{\textbf{Ankur Sinha}\textsuperscript{1}, Khanak Khandelwal\textsuperscript{2}, Padraig Gleeson\textsuperscript{1}}
+\institute[Inst]{\textsuperscript{1}Gleeson Lab, University College London; \textsuperscript{2}Indian Institute of Technology Jodhpur, India}
 \begin{document}
 \begin{frame}{}
   \begin{block}{AI agents: completion is not correctness}
     \begin{columns}
       \begin{column}{0.70\textwidth}
         \begin{itemize}
-          \item Standard coding agents use a flat ReAct loop: the same LLM \alert{hypothesizes}, \alert{runs analyses} and \alert{reviews completion} \cite{Prasad2024}.
+          \item Standard coding agents use a flat ReAct loop: the same LLM \alert{hypothesizes}, \alert{runs analyses} and \alert{reviews completion}~\cite{Prasad2024}.
           \item Assumptions and biases from planning persist into evaluation.
-          \item Completion is tested empirically (unit tests), i.e. black-box testing.
+          \item Completion is tested empirically (unit tests), i.e.\ black-box testing.
           \item Correctness is still left to the user to verify---like \alert{\emph{reviewing your own paper}}.
         \end{itemize}
         \vspace{1ex}
@@ -51,7 +51,7 @@
     \begin{columns}
       \begin{column}{0.75\textwidth}
         \begin{itemize}
-          \item \alert{Separate LLM invocations} for planner, executor and evaluator \cite{Kambhampati2024}.
+          \item \alert{Separate LLM invocations} for planner, executor and evaluator~\cite{Kambhampati2024}.
           \item Each role \alert{only owns} its output (plan, commands, review).
           \item Plan steps and success criteria are fixed \alert{before} execution.
           \item Evaluator \alert{independently} ascertains success/failure and provides feedback to planner/executor.
@@ -89,19 +89,21 @@
 
   \begin{block}{Where we are now and outlook}
     \begin{columns}
-      \begin{column}{0.40\textwidth}
+      \begin{column}{0.45\textwidth}
         \begin{itemize}
           \item \alert{Retrieval Augmented Generation (RAG)} pipeline ready today: \texttt{pip install klea-rag}.
+          \item \alert{Terminal} and \alert{web} graphical interfaces.
           \item \alert{Bring-your-own LLM} (OpenAI-compatible, Anthropic, HuggingFace, custom, local) with runtime switching.
           \item \alert{General task agent}: in QA/testing, pending release.
           \item \alert{Scientific mode}: in progress.
           \item \alert{Benchmarking}: in progress.
+          \item Funded by a \alert{UK BioFAIR Pathfinder} grant.
           \item Contributions, collaborations, use-cases welcome.
           \item Current testing/integration platforms:
         \end{itemize}
       \end{column}
-      \begin{column}{0.58\textwidth}
-      \includegraphics[width=\textwidth,keepaspectratio]{klea-screenshot.png}
+      \begin{column}{0.51\textwidth}
+      \includegraphics[width=\textwidth,keepaspectratio]{klea-rag-screenshot.png}
       \end{column}
     \end{columns}
     \vspace{1ex}

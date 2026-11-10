@@ -9,38 +9,36 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % UCL colors: https://www.ucl.ac.uk/brand/brand-essentials/colour-palette#colour-pairings
-\definecolor{UCLDarkBlue}{cmyk}{1.0,0.87,0.43,0.46}
+\definecolor{UCLDarkPurple}{cmyk}{0.8,1,0,0.5}
 \definecolor{UCLBlack}{cmyk}{1.0,1.0,1.0,1.0}
 \definecolor{UCLWhite}{cmyk}{0.0,0.0,0.0,0.0}
-\definecolor{UCLPink}{cmyk}{0.24,0.99,0.31,0.15}
-\definecolor{UCLYellow}{cmyk}{0.0,0.23,0.84,0.0}
-\definecolor{UCLGreen}{cmyk}{0.62,0.0,0.83,0.0}
-\definecolor{UCLPurple}{cmyk}{0.87,1.0,0.18,0.06}
-\definecolor{UCLLightBlue}{cmyk}{0.66,0.00,0.29,0.00}
+\definecolor{UCLBrightPurple}{cmyk}{0.5,0.61,0.0,0.0}
+\definecolor{UCLMidPurple}{cmyk}{0.35,0.42,0.0,0.0}
+\definecolor{UCLHeritageBlue}{cmyk}{0.55,0.0,0.05,0.0}
 
 \definecolor{CoolGrey}{cmyk}{0.12,0.08,0.08,0.23}
 \definecolor{WarmGrey}{cmyk}{0.16,0.23,0.23,0.44}
 \definecolor{Stone}{cmyk}{0.11,0.13,0.30,0.32}
 
-\setbeamercolor{headline}{fg=white,bg=UCLBlack}
+\setbeamercolor{headline}{bg=UCLDarkPurple,fg=white}
 \setbeamercolor{title in headline}{fg=white}
-\setbeamercolor{author in headline}{fg=CoolGrey}
-\setbeamercolor{institute in headline}{fg=CoolGrey}
-\setbeamercolor{separation line}{fg=CoolGrey}
+\setbeamercolor{author in headline}{fg=white}
+\setbeamercolor{institute in headline}{fg=white}
+\setbeamercolor{separation line}{fg=white}
 
-\setbeamercolor{footline}{fg=UCLDarkBlue, bg=white}
+\setbeamercolor{footline}{fg=UCLDarkPurple, bg=white}
 \setbeamerfont{footline}{size=\LARGE}
 \setbeamercolor{lower separation line foot}{fg=CoolGrey, bg=white}
 \setbeamercolor{upper separation line foot}{fg=CoolGrey, bg=white}
-\setbeamercolor{author in head/foot}{fg=CoolGrey, bg=UCLDarkBlue}
-\setbeamercolor{title in head/foot}{fg=CoolGrey, bg=UCLDarkBlue}
+\setbeamercolor{author in head/foot}{fg=CoolGrey, bg=UCLDarkPurple}
+\setbeamercolor{title in head/foot}{fg=CoolGrey, bg=UCLDarkPurple}
 
 \setbeamercolor*{block body}{fg=black, bg=white}
-\setbeamercolor*{block title}{bg=UCLBlack, fg=white}
+\setbeamercolor*{block title}{bg=UCLDarkPurple, fg=white}
 \setbeamerfont{block title}{size=\LARGE}
 \setbeamerfont{block body}{size=\large}
 
-\setbeamercolor*{alerted text}{fg=UCLPink}
+\setbeamercolor*{alerted text}{fg=UCLMidPurple}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -84,7 +82,7 @@
       \begin{column}{590mm}
         \vskip4ex
         \raggedleft{}
-        \usebeamercolor{title in headline}{\setstretch{1.2}\color{fg}\textbf{\LARGE{\inserttitle}\\}}
+        \usebeamercolor{title in headline}{\setstretch{1.2}\color{fg}\textbf{\huge{\inserttitle}\\}}
         \vskip3ex
       \end{column}
       \begin{column}{5mm}
@@ -97,7 +95,7 @@
         \vskip1cm
         \vskip1.5cm
       \end{column}
-      \begin{column}{650mm}
+      \begin{column}{414mm}
         \usebeamercolor{author in headline}{\color{fg}\large{\insertauthor}\\}
         \vskip2ex
         \usebeamercolor{institute in headline}{\color{fg}\large{\insertinstitute}\\[1ex]}
@@ -108,7 +106,7 @@
         \vskip1.5cm
       \end{column}
       \begin{column}{120mm}
-        \includegraphics[width=12cm,keepaspectratio]{UCL-logo.pdf}
+        \includegraphics[width=12cm,keepaspectratio]{ucl-logo-new-light-nobg.png}
       \end{column}
       \begin{column}{30mm}
         \vskip1cm
@@ -125,10 +123,10 @@
   \end{beamercolorbox}
 
   \leavevmode%
-  \hbox{\begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm plus1fill,rightskip=.3cm]{author in head/foot}%
+  \hbox{\begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm plus1fill,rightskip=1cm]{author in head/foot}%
       \texttt{\LARGE https://klea.science}
     \end{beamercolorbox}%
-    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm,rightskip=.3cm plus1fil]{title in head/foot}%
+    \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=1cm,rightskip=.3cm plus1fil]{title in head/foot}%
       \texttt{\LARGE ankur.sinha@ucl.ac.uk}
     \end{beamercolorbox}}%
   \vskip0pt%
